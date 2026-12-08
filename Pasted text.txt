@@ -1,0 +1,146 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Business Growth Solutions</title>
+ <style>
+ :root {
+ --forest-green: #1A4D2E;
+ --rich-gold: #C5A059;
+ --electric-blue: #007BFF;
+ --text-light: #ffffff;
+ --text-dark: #333333;
+ }
+
+ * { margin: 0; padding: 0; box-sizing: border-box; }
+
+ body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: var(--text-dark); background-color: #f4f4f4; }
+
+ /* Navigation */
+ nav { background: var(--forest-green); color: var(--text-light); padding: 1rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+ .logo-placeholder { width: 120px; height: 40px; background-color: var(--rich-gold); display: flex; align-items: center; justify-content: center; color: var(--forest-green); font-weight: bold; border-radius: 4px; font-size: 0.8rem; }
+ .hamburger { cursor: pointer; display: flex; flex-direction: column; gap: 5px; background: none; border: none; padding: 10px; }
+ .hamburger span { display: block; width: 25px; height: 3px; background: var(--rich-gold); border-radius: 2px; }
+ .nav-links { position: absolute; top: 100%; left: 0; width: 100%; background: var(--forest-green); flex-direction: column; display: none; padding: 1rem; text-align: center; }
+ .nav-links.active { display: flex; }
+ .nav-links a { color: var(--text-light); text-decoration: none; padding: 1rem; display: block; font-weight: bold; }
+ .nav-links a:hover { color: var(--rich-gold); }
+
+ /* Hero Section */
+ .hero { background-color: var(--forest-green); color: var(--text-light); padding: 3rem 1.5rem; text-align: center; }
+ .hero-image { width: 100%; max-width: 600px; height: 250px; background-color: var(--electric-blue); margin: 2rem auto; border: 4px solid var(--rich-gold); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.5); }
+ h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+
+ /* Sections */
+ section { padding: 3rem 1.5rem; max-width: 800px; margin: 0 auto; }
+ h2 { color: var(--forest-green); margin-bottom: 1.5rem; }
+ h3 { color: var(--rich-gold); margin: 1rem 0; }
+ .btn { display: inline-block; background-color: var(--rich-gold); color: white; padding: 1rem 2rem; text-decoration: none; border-radius: 5px; transition: background 0.3s; min-height: 44px; line-height: 44px; border: none; cursor: pointer; width: 100%; font-size: 1rem; font-weight: bold; }
+ .btn:hover { background-color: var(--electric-blue); }
+ .grid { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+
+ /* Tech Section Styling */
+ .tech-section { background: #e8f0e9; }
+ .tech-section ul { margin-left: 1.5rem; }
+ .tech-section li { margin-bottom: 0.5rem; }
+
+ /* Form Styling */
+ .contact-form { background: #fff; padding: 2rem; border-radius: 8px; border-top: 5px solid var(--rich-gold); }
+ .form-group { margin-bottom: 1.5rem; }
+ label { display: block; margin-bottom: 0.5rem; font-weight: bold; }
+ input, textarea { width: 100%; padding: 1rem; border: 1px solid #ccc; border-radius: 4px; font-size: 1rem; }
+
+ /* Footer */
+ footer { background-color: var(--forest-green); color: var(--text-light); padding: 3rem 1.5rem; margin-top: 2rem; }
+ .footer-container { display: grid; grid-template-columns: 1fr; gap: 2rem; max-width: 800px; margin: 0 auto; }
+ .footer-section h4 { color: var(--rich-gold); margin-bottom: 1rem; font-size: 1.1rem; }
+ </style>
+</head>
+<body>
+
+ <nav>
+ <div class="logo-placeholder">LOGO</div>
+ <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+ <span></span><span></span><span></span>
+ </button>
+ <div class="nav-links" id="nav-links">
+ <a href="#what-we-offer">Services</a>
+ <a href="#tech-advancement">Advancement</a>
+ <a href="#contact">Contact</a>
+ </div>
+ </nav>
+
+ <header class="hero">
+ <h1>Transform Your Business Vision</h1>
+ <div class="hero-image">HERO IMAGE PLACEHOLDER</div>
+ <p>Strategic solutions designed to elevate your brand performance.</p>
+ </header>
+
+ <main>
+ <section id="what-we-offer">
+ <h2>What We Offer</h2>
+ <div class="grid">
+ <div><h3>Strategic Consulting</h3><p>Tailored roadmaps to ensure your business scales.</p></div>
+ <div><h3>Operational Excellence</h3><p>Streamlining internal processes to maximize output.</p></div>
+ </div>
+ </section>
+
+ <section id="tech-advancement" class="tech-section">
+ <h2>Technological Advancement</h2>
+ <p>We leverage modern tools to simplify your workflow and unlock new growth opportunities.</p>
+ <h3>How Technology Drives Your Growth</h3>
+ <ul>
+ <li><strong>Efficiency:</strong> Automating repetitive tasks so you can focus on high-impact decision-making.</li>
+ <li><strong>Scalability:</strong> Using flexible systems that grow alongside your customer base.</li>
+ <li><strong>Insight:</strong> Turning simple data into clear roadmaps for your future success.</li>
+ <li><strong>Connectivity:</strong> Keeping your team and your clients aligned, no matter where they are.</li>
+ </ul>
+ </section>
+
+ <section id="contact">
+ <h2>Contact Us</h2>
+ <form class="contact-form">
+ <div class="form-group">
+ <label for="name">Name</label>
+ <input type="text" id="name" required>
+ </div>
+ <div class="form-group">
+ <label for="email">Email</label>
+ <input type="email" id="email" required>
+ </div>
+ <div class="form-group">
+ <label for="message">Message</label>
+ <textarea id="message" rows="5" required></textarea>
+ </div>
+ <button type="submit" class="btn">Send Message</button>
+ </form>
+ </section>
+ </main>
+
+ <footer>
+ <div class="footer-container">
+ <div class="footer-section">
+ <h4>Contact Details</h4>
+ <p>Email: contact@business.com</p>
+ <p>Phone: +1 (555) 000-0000</p>
+ </div>
+ <div class="footer-section">
+ <h4>Follow Us</h4>
+ <p>LinkedIn | Twitter/X | Instagram</p>
+ </div>
+ </div>
+ </footer>
+
+ <script>
+ const hamburger = document.getElementById('hamburger');
+ const navLinks = document.getElementById('nav-links');
+ hamburger.addEventListener('click', () => { navLinks.classList.toggle('active'); });
+ document.querySelectorAll('.nav-links a').forEach(link => {
+ link.addEventListener('click', () => { navLinks.classList.remove('active'); });
+ });
+ </script>
+</body>
+</html>
+```
